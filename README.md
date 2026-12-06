@@ -13,14 +13,13 @@ This project analyzes demographic data from the 1994 U.S. Census database using 
 - `demographic_data_analyzer.py`: Main script containing the analysis logic.
 - `main.py`: Script to run and print the results.
 - `test_module.py`: Basic unit tests to validate the functionality.
-
+##actualizado
 ## Usage
 
 Run the following command to execute the analysis:
 
 ```bash
 python main.py
-##actualizado
 ```
 
 Run tests using:
